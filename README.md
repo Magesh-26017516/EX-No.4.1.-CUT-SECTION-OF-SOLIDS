@@ -1,6 +1,6 @@
 
 ## DATE: 22-10-2026
-
+## EX-No.4.1.-CUT-SECTION-OF-SOLIDS
 ## AIM
 To draw the given mechanical component using the provided orthographic and isometric 
 views, following the specified dimensions, geometrical proportions, and engineering drawing 
